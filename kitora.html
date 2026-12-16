@@ -41,6 +41,22 @@ section{padding:64px 0} section.alt{background:#fff} h2{font-size:clamp(28px,4vw
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px} summary{font-weight:700;color:var(--navy);cursor:pointer} details p{color:var(--muted);margin:10px 0 0}
 .contact{background:var(--navy);color:#fff;border-radius:28px;padding:44px;text-align:center} .contact h2{color:#fff} .contact p{color:#D7E3EA;max-width:560px;margin:0 auto 26px}
 footer{background:#03121D;color:#AFC3CF;padding:36px 0;font-size:15px} footer strong{color:#fff}
+
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-bottom:12px}
+.badge.free{background:var(--orange);color:#fff}.badge.shop{background:#E6F7F5;color:#007A70}.badge.sales{background:#FFF1E6;color:#C65A00}.badge.pop{background:#EAF0F5;color:var(--navy)}
+.hook{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hook span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.pain{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.pain .card{border-top:5px solid var(--orange)} .pain .bad{color:#B3261E;font-weight:700} .pain .good{color:#007A70;font-weight:700}
+.freebox{background:linear-gradient(135deg,#FF7A1A,#FF9A3D);color:#fff;border-radius:28px;padding:44px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
+.freebox h2{color:#fff}.freebox p{color:#FFF3E8;font-size:17px}.freebox .btn{background:#fff;color:var(--navy)}
+.freebox ul{margin:0;padding-left:20px}.freebox li{margin:8px 0;font-weight:600}
+.compare{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden}
+.compare th,.compare td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line)}
+.compare th{background:var(--navy);color:#fff}.compare td:first-child{font-weight:700;color:var(--navy)}
+.compare .win{color:#007A70;font-weight:800}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.trust .card{text-align:center}.trust .tick{font-size:26px;color:var(--teal);font-weight:900}
+@media(max-width:760px){.freebox{grid-template-columns:1fr;padding:30px 22px}}
 @media(max-width:640px){nav.links{display:none}.hero{padding:48px 0}.hero .logo{height:92px}section{padding:44px 0}.contact{padding:30px 20px}}
 </style>
 </head>
@@ -82,11 +98,27 @@ footer{background:#03121D;color:#AFC3CF;padding:36px 0;font-size:15px} footer st
   <text x="220" y="212" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="37" font-weight="600" letter-spacing="0.2" fill="#123A52">Ready tools. Real work done.</text>
   <text x="221" y="262" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="3.4" fill="#5A6B78">A NOVARIS GROUP COMPANY</text>
 </svg>
-<h1>Ready tools.<br><span>Real work done.</span></h1>
-<p class="lead">Kitora makes simple, ready-to-use Excel sheets and work tools for business owners, sales teams, marketers and professionals. Pick a tool, open it, and start working the same day. No new software to learn, no big price.</p>
-<div class="cta-row"><a class="btn primary" href="#tools">Browse tools</a><a class="btn whatsapp" href="#contact" data-whatsapp-placeholder>Talk to us on WhatsApp</a></div>
+<h1>Stop doing maths<br>in your head. <span>Open. Type. Done.</span></h1>
+<p class="lead">Ready Excel tools for shops, sales teams and working people. Cash closing, staff pay, sales reports, invoices — type in the yellow cells and the totals, reports and warnings are ready. Same day. No new software. No monthly rent.</p>
+<div class="hook"><span>✓ Start today</span><span>✓ English + Malayalam guide</span><span>✓ Phone or laptop</span><span>✓ One small payment</span></div>
+<div class="cta-row"><a class="btn primary" href="#tools">See 8 ready tools ↓</a><a class="btn whatsapp" href="assets/tools/kitora-daily-closing-sheet.xlsx" download>Free Daily Closing Sheet</a><a class="btn whatsapp" href="#contact" data-whatsapp-placeholder>Talk to us on WhatsApp</a></div>
 <p class="note">Works in Excel on phone or laptop · Short how-to guides in English and Malayalam · WhatsApp support</p>
 </div></div>
+
+<section><div class="wrap"><h2>Sound familiar?</h2><p class="sub">Every Kitora tool starts from a real daily headache — and ends with a clear number.</p>
+<div class="pain">
+<article class="card"><p class="bad">✕ “Cash is short tonight. Where did it go?”</p><p class="good">→ Daily Closing shows OK, Short or Excess in 2 minutes.</p></article>
+<article class="card"><p class="bad">✕ “Month end. Salary calculation again, full day gone.”</p><p class="good">→ Mark P/A daily. Pay + payslip ready automatically.</p></article>
+<article class="card"><p class="bad">✕ “Sales team visited… but who followed up?”</p><p class="good">→ Every call, order and late follow-up in red, on one screen.</p></article>
+<article class="card"><p class="bad">✕ “Who still owes me money? Since when?”</p><p class="good">→ Invoice Tracker shows balance, overdue and days late.</p></article>
+</div></div></section>
+
+<section class="alt"><div class="wrap"><div class="freebox"><div>
+<span class="badge free" style="background:#fff;color:#C65A00">Free · Start here</span>
+<h2>Try Kitora free tonight.</h2>
+<p>Download the Daily Closing Sheet free. Close tonight's cash in 2 minutes and know if anything is short — before you spend one rupee.</p>
+<a class="btn" href="assets/tools/kitora-daily-closing-sheet.xlsx" download>Download FREE Daily Closing Sheet</a>
+</div><ul><li>✓ Opening cash to closing cash</li><li>✓ UPI, card, credit, expenses</li><li>✓ Short / Excess warning</li><li>✓ WhatsApp day report + month chart</li></ul></div></div></section>
 
 <section><div class="wrap"><h2>Who Kitora helps</h2><p class="sub">Built for working people who need clear numbers and ready formats — not costly software.</p>
 <div class="grid-cards"><article class="card who"><div class="dot" aria-hidden="true"></div><h3>Small shops and new businesses</h3></article>
@@ -97,56 +129,48 @@ footer{background:#03121D;color:#AFC3CF;padding:36px 0;font-size:15px} footer st
 <article class="card who"><div class="dot" aria-hidden="true"></div><h3>Freelancers and professionals</h3></article>
 <article class="card who"><div class="dot" aria-hidden="true"></div><h3>Anyone who wants to plan and track their own work</h3></article></div></div></section>
 
-<section class="alt" id="tools"><div class="wrap"><h2>Tool areas</h2><p class="sub">Single tools, area packs and custom setups at small, fair prices. Prices: ask on WhatsApp.</p>
-<div class="grid-areas"><article class="card area" id="area-1">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 1</p><h3>Shop and Small Business</h3><p>Daily shop numbers, stock and credit — clear in minutes.</p>
-      <ul><li>Daily closing sheet</li><li>Stock tracker</li><li>Credit customer book</li><li>Expense tracker</li><li>Simple invoice maker</li><li>Monthly profit and loss</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-2">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 2</p><h3>Business Owners</h3><p>Cash, staff, suppliers and profit under control.</p>
-      <ul><li>Cash flow planner</li><li>Staff salary and attendance sheet</li><li>Supplier payment tracker</li><li>Pricing and break-even calculator</li><li>Yearly budget</li><li>KPI dashboard</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-3">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 3</p><h3>Sales Teams</h3><p>Leads, visits, targets and follow-ups — nothing missed.</p>
-      <ul><li>Lead tracker</li><li>Follow-up list</li><li>Daily call and visit report</li><li>Target and incentive calculator</li><li>Sales pipeline</li><li>Visit route plan</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-4">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 4</p><h3>Marketing</h3><p>Plan campaigns and offers, track every rupee of spend.</p>
-      <ul><li>Campaign planner</li><li>Marketing budget tracker</li><li>Offers and promotion calendar</li><li>Competitor price check</li><li>Event and stall planner</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-5">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 5</p><h3>Digital Marketing and Social Media</h3><p>Content, ads and client reports in one ready system.</p>
-      <ul><li>Content calendar</li><li>Post planner</li><li>Caption and hashtag bank</li><li>Ad spend and results tracker</li><li>Client report template</li><li>Influencer tracker</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-6">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 6</p><h3>Professionals and Freelancers</h3><p>Clients, projects, invoices and time — organised.</p>
-      <ul><li>Client and project tracker</li><li>Invoice and payment tracker</li><li>Time sheet</li><li>Proposal template</li><li>Quotation maker</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-7">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 7</p><h3>Personal Productivity</h3><p>Plan your day, week and goals simply.</p>
-      <ul><li>To-do list</li><li>Weekly planner</li><li>Goal tracker</li><li>Habit tracker</li><li>Meeting notes and action list</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
-<article class="card area" id="area-8">
-      <div class="preview" aria-label="Preview coming"><span class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Preview coming</span></div>
-      <p class="kicker">Tool area 8</p><h3>Kitora Services</h3><p>We set it up with your data, your items and your logo.</p>
-      <ul><li>Setup with your own data</li><li>Custom changes</li><li>Branded version with your logo</li><li>How-to video in your language</li><li>WhatsApp support plan</li></ul>
-      <div class="area-foot"><strong>Ask on WhatsApp</strong><a class="btn small ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></div>
-    </article>
+<section class="alt" id="tools"><div class="wrap"><h2>Ready now — 8 tools</h2><p class="sub">Download, type in the yellow cells, and the tool does the rest. Every tool comes with sample rows, step-by-step guide inside the file in English and Malayalam, Read Me and a Licence for one business. Formulas locked so nothing breaks by mistake. Pick ₹ or $ as your currency. Works in Microsoft Excel on laptop, Excel on the web and the free Excel phone app. No macros, nothing to install.</p>
+<div class="grid-areas"><article class="card area" id="tool-1"><span class="badge free">Free · Best for shops</span><p class="kicker">Shop and Small Business</p><h3>Daily Closing Sheet</h3><p><strong>Close your shop's cash every night in 2 minutes and know if anything is short.</strong></p><p>For: Shop owners, small stores, counters</p><ul><li>Type opening cash, cash, UPI, card and credit sales, expenses and cash counted</li><li>Works out the cash that should be in the drawer</li><li>Shows OK in green, or Short / Excess in red, with the amount</li><li>Carries tonight's cash to tomorrow's opening by itself</li><li>Day report to share on WhatsApp, month report with totals by payment type and a daily sales chart</li></ul><div class="area-foot"><strong>FREE</strong><a class="btn small primary" href="assets/tools/kitora-daily-closing-sheet.xlsx" download>Download FREE</a></div></article>
+<article class="card area" id="tool-2"><span class="badge shop">Best for owners</span><p class="kicker">Business Owners</p><h3>Staff Attendance and Salary Sheet</h3><p><strong>Mark attendance daily and get every staff member's pay and payslip at month end.</strong></p><p>For: Business owners with 2 to 30 staff</p><ul><li>Pick P, A, Leave, Half day, Holiday or Weekly off for each day</li><li>Counts paid days and works out pay for the month</li><li>Adds overtime and allowances, takes off advances and other deductions</li><li>Net pay for each person and the total pay for the month</li><li>Printable payslip: pick a name and it's ready</li><li>Note: a pay sheet, not statutory payroll (PF, ESI not included)</li></ul><div class="area-foot"><strong>₹499 / $6</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20Staff%20Attendance%20and%20Salary%20Sheet">Buy / Ask on WhatsApp</a></div></article>
+<article class="card area" id="tool-3"><span class="badge sales">Sales favourite</span><p class="kicker">Sales Teams</p><h3>Daily Call and Visit Report</h3><p><strong>Every call and visit in one place, and each salesperson's month on one screen.</strong></p><p>For: Field sales teams, distributors, sales managers</p><ul><li>One line per call or visit: salesperson, customer, type, order, collection</li><li>Customer area fills in by itself</li><li>Productive calls and productive % per person</li><li>Follow-up dates: late follow-ups turn red</li><li>Team report for the month, day report for any date, and an orders chart</li></ul><div class="area-foot"><strong>₹449 / $6</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20Daily%20Call%20and%20Visit%20Report">Buy / Ask on WhatsApp</a></div></article>
+<article class="card area" id="tool-4"><span class="badge pop">Marketing</span><p class="kicker">Marketing</p><h3>Marketing Budget Tracker</h3><p><strong>Plan your marketing money, log every spend and see what each activity brought back.</strong></p><p>For: Marketing teams, owners who run ads and promotions</p><ul><li>12-month budget plan by activity (ads, print, events, influencers and more)</li><li>Log each payment with the leads and sales it brought</li><li>Planned vs spent vs left for the month and the whole year</li><li>Over budget turns red, 80% used turns orange</li><li>Cost per lead, return on spend, and a month-by-month chart</li></ul><div class="area-foot"><strong>₹399 / $5</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20Marketing%20Budget%20Tracker">Buy / Ask on WhatsApp</a></div></article>
+<article class="card area" id="tool-5"><span class="badge pop">Creators</span><p class="kicker">Digital Marketing and Social Media</p><h3>Social Media Content Calendar</h3><p><strong>Plan every post, see what's late, and know what each month delivered.</strong></p><p>For: Social media managers, creators, brands</p><ul><li>One line per post: date, platform, content pillar, format, topic, who does it</li><li>Status from Idea to Posted; late posts turn red, due soon turns orange</li><li>Week view of the week's posts in date order</li><li>Month report: posts per platform, reach and likes, status count</li><li>Content pillar mix as a pie chart</li></ul><div class="area-foot"><strong>₹399 / $5</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20Social%20Media%20Content%20Calendar">Buy / Ask on WhatsApp</a></div></article>
+<article class="card area" id="tool-6"><span class="badge shop">Freelancers</span><p class="kicker">Professionals and Freelancers</p><h3>Invoice and Payment Tracker</h3><p><strong>Know who owes you, how much, and since when.</strong></p><p>For: Freelancers, consultants, small agencies</p><ul><li>List every invoice with amount, tax and due date</li><li>Log payments as they come, part payments too</li><li>Balance and status for each invoice: Paid, Part paid, Due or Overdue in red</li><li>Days late for each overdue invoice</li><li>Summary: billed and received this month, total owed, and who owes what, with a chart</li><li>Note: tracks invoices; it does not make the tax invoice document</li></ul><div class="area-foot"><strong>₹499 / $6</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20Invoice%20and%20Payment%20Tracker">Buy / Ask on WhatsApp</a></div></article>
+<article class="card area" id="tool-7"><span class="badge pop">Everyday</span><p class="kicker">Personal Productivity</p><h3>To-do List and Weekly Planner</h3><p><strong>One list for everything, a clear today, and a top 3 for each day of the week.</strong></p><p>For: Anyone who wants to get organised</p><ul><li>Tasks with category, priority, due date and status</li><li>Today page: due today and late tasks, high priority first</li><li>Next 6 days list</li><li>Week plan: top 3 for each day, tick when done</li><li>Week done % to see how the week went</li></ul><div class="area-foot"><strong>₹299 / $4</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20To-do%20List%20and%20Weekly%20Planner">Buy / Ask on WhatsApp</a></div></article>
+<article class="card area" id="tool-8"><span class="badge sales">For employees</span><p class="kicker">Working Professionals</p><h3>Daily Work Log and Monthly Report</h3><p><strong>Write down what you did each day and get a ready monthly report for your manager or appraisal.</strong></p><p>For: Employees, team leads, anyone who reports monthly</p><ul><li>One line per piece of work: project, type of work, hours, result, issue</li><li>Hours by project and by type of work, with share %</li><li>Hours for each day; short days show orange</li><li>Open issues list until they are fixed</li><li>One-page month report to copy into an email or print to PDF</li></ul><div class="area-foot"><strong>₹349 / $5</strong><a class="btn small ghost" href="mailto:kitora@novarisgroup.in?subject=Buy%20Kitora%20-%20Daily%20Work%20Log%20and%20Monthly%20Report">Buy / Ask on WhatsApp</a></div></article>
+</div>
+<p style="margin-top:22px;color:var(--muted)">Payment: UPI for India, card or PayPal link for buyers abroad. Delivery: download link or WhatsApp. Setup with your data: ₹1,999 / $25 per tool, plus 30 days of WhatsApp help.</p>
+</div></section>
+
+<section id="coming"><div class="wrap"><h2>Coming soon</h2><p class="sub">More ready tools are being built. Shop Pack (5 shop tools together): ₹799 / $9 — coming soon.</p>
+<div class="grid-cards">
+<article class="card"><h3>Shop and Small Business</h3><p>Stock Tracker, Credit Customer Book, Expense Tracker, Simple Invoice Maker, Purchase Book, Monthly Profit and Loss, Item Price List, Supplier List</p></article>
+<article class="card"><h3>Business Owners</h3><p>Cash Flow Planner, Supplier Payment Tracker, Pricing and Break-even Calculator, Yearly Budget, KPI Dashboard, Business Startup Cost Planner, Loan and EMI Tracker, Asset Register</p></article>
+<article class="card"><h3>Sales Teams</h3><p>Lead Tracker, Follow-up List, Target and Incentive Calculator, Sales Pipeline, Visit Route Plan, Customer Master List, Order Booking Sheet, Sales Team Dashboard, Payment Collection Tracker</p></article>
+<article class="card"><h3>Marketing</h3><p>Campaign Planner, Offers and Promotion Calendar, Competitor Price Check, Event and Stall Planner, Trade Marketing Tracker, Customer Feedback Log, Brand Visibility Checklist</p></article>
+<article class="card"><h3>Digital Marketing and Social Media</h3><p>Post Planner, Caption and Hashtag Bank, Ad Spend and Results Tracker, Client Report Template, Influencer Tracker, Social Media Growth Tracker, Client and Retainer Tracker, Website and SEO Checklist</p></article>
+<article class="card"><h3>Professionals and Freelancers</h3><p>Client and Project Tracker, Time Sheet, Proposal Template, Quotation Maker, Income and Expense Tracker, Rate Card Calculator</p></article>
+<article class="card"><h3>Personal Productivity</h3><p>Goal Tracker, Habit Tracker, Meeting Notes and Action List, Personal Budget, Job Application Tracker, Learning Tracker</p></article>
+<article class="card"><h3>Working Professionals</h3><p>KPI and Appraisal Tracker, Leave and Attendance Tracker, Salary Slip and Gratuity Calculator, Salary Savings and Remittance Planner, Career and Skills Plan, Task Handover Sheet, Work Expense Claim Sheet</p></article>
 </div></div></section>
+
+<section><div class="wrap"><h2>Why people buy Kitora</h2><p class="sub">Not a blank template. A finished tool, made from real shop and sales work.</p>
+<div class="trust">
+<article class="card"><div class="tick">✓</div><h3>Yellow cells only</h3><p>Type only where it is yellow. Formulas locked — nothing breaks by mistake.</p></article>
+<article class="card"><div class="tick">✓</div><h3>English + Malayalam</h3><p>Step-by-step guide inside every file, in both languages.</p></article>
+<article class="card"><div class="tick">✓</div><h3>Phone Excel works</h3><p>Laptop, Excel web, or the free Excel phone app. No macros, nothing to install.</p></article>
+<article class="card"><div class="tick">✓</div><h3>WhatsApp setup help</h3><p>We can load your items, staff or customers and send it ready.</p></article>
+<article class="card"><div class="tick">✓</div><h3>₹ or $ currency</h3><p>Pick your currency inside the tool. Sample rows show how it works.</p></article>
+</div></div></section>
+
+<section class="alt"><div class="wrap"><h2>Kitora vs costly software</h2><p class="sub">Big software is built for big companies. Kitora is built for your daily work.</p>
+<table class="compare"><tr><th></th><th>Costly software</th><th>Kitora</th></tr>
+<tr><td>Price</td><td>Monthly rent, every month, forever</td><td class="win">One small payment: ₹299–₹499</td></tr>
+<tr><td>Learning</td><td>Training, settings, new system</td><td class="win">Open Excel. Type in yellow cells.</td></tr>
+<tr><td>Start time</td><td>Setup calls and waiting</td><td class="win">Start the same day</td></tr>
+<tr><td>Your data</td><td>Inside their system</td><td class="win">Your file, with you</td></tr>
+<tr><td>Help</td><td>Ticket and waiting</td><td class="win">WhatsApp setup help</td></tr>
+</table></div></section>
 
 <section id="how"><div class="wrap"><h2>How it works</h2><p class="sub">Three simple steps.</p>
 <div class="steps">
@@ -164,15 +188,20 @@ footer{background:#03121D;color:#AFC3CF;padding:36px 0;font-size:15px} footer st
 
 <section id="buy"><div class="wrap"><h2>How to buy</h2><p class="sub">Three levels. Optional monthly WhatsApp support plan also available.</p>
 <div class="buy">
-<article class="card"><h3>Single Tool</h3><p>One ready file for one job.</p><p class="price">Ask on WhatsApp</p><a class="btn ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></article>
-<article class="card featured"><h3>Area Pack</h3><p>All tools in one area at a saving — for example, the Sales Team Pack.</p><p class="price">Ask on WhatsApp</p><a class="btn ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></article>
-<article class="card"><h3>Custom Setup</h3><p>We load your data, your items and your logo, plus a how-to video.</p><p class="price">Ask on WhatsApp</p><a class="btn ghost" href="#contact" data-whatsapp-placeholder>Request setup</a></article>
+<article class="card"><h3>Single Tool</h3><p>One ready file for one job. Daily Closing Sheet is FREE.</p><p class="price">₹299–₹499 / $4–$6</p><a class="btn ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></article>
+<article class="card featured"><h3>Area Pack</h3><p>Tools in one area at a saving. Shop Pack (5 shop tools): ₹799 / $9 — coming soon.</p><p class="price">Ask on WhatsApp</p><a class="btn ghost" href="#contact" data-whatsapp-placeholder>Ask on WhatsApp</a></article>
+<article class="card"><h3>Custom Setup</h3><p>We load your data, test it and send it back, plus 30 days of WhatsApp help.</p><p class="price">₹1,999 / $25 per tool</p><a class="btn ghost" href="#contact" data-whatsapp-placeholder>Request setup</a></article>
 </div></div></section>
 
 <section class="alt" id="faq"><div class="wrap"><h2>FAQ</h2><p class="sub">Common questions.</p><details><summary>Do I need special software?</summary><p>No, any version of Excel works, including the free Excel app on phone.</p></details>
 <details><summary>Can I use it on my phone?</summary><p>Yes.</p></details>
 <details><summary>Can you add my items and logo?</summary><p>Yes, with Custom Setup.</p></details>
 <details><summary>Is there a how-to video?</summary><p>Yes, every tool comes with a short guide.</p></details>
+<details><summary>I am not good with Excel. Can I use it?</summary><p>Yes. You type only in yellow cells. Sample rows and the English/Malayalam guide inside show every step. If you want, we set it up with your data on WhatsApp.</p></details>
+<details><summary>Why pay when free templates are online?</summary><p>Free templates are blank and break easily. Kitora tools are finished: formulas locked, warnings in red/green, reports and charts ready, guide in English and Malayalam, and setup help if you need it.</p></details>
+<details><summary>Is it one-time payment or monthly?</summary><p>One small payment per tool. No monthly rent. Optional WhatsApp support plan is separate, only if you want it.</p></details>
+<details><summary>How do I pay and receive the tool?</summary><p>UPI for India, card or PayPal link for buyers abroad. Delivery by download link or WhatsApp.</p></details>
+<details><summary>Can I try before buying?</summary><p>Yes — the Daily Closing Sheet is completely free. Download it, use it tonight, then decide.</p></details>
 <details><summary>How do I get help?</summary><p>Message us on WhatsApp.</p></details></div></section>
 
 
@@ -182,7 +211,7 @@ footer{background:#03121D;color:#AFC3CF;padding:36px 0;font-size:15px} footer st
 <div class="step"><b>2</b><h3>What you send us</h3><p>Your item list, prices, staff or customer details, and your logo — whatever the tool needs.</p></div>
 <div class="step"><b>3</b><h3>What you get</h3><p>A ready file with your data inside, plus a short how-to video/guide in English or Malayalam and WhatsApp support.</p></div>
 </div>
-<p style="margin-top:22px"><strong>Delivery time and price: Ask on WhatsApp.</strong></p>
+<p style="margin-top:22px"><strong>Setup with your data: ₹1,999 / $25 per tool.</strong> Custom changes, branded version with your name and logo, how-to video using your own file, WhatsApp support plan and custom tool built for your business — ask on WhatsApp or email kitora@novarisgroup.in.</p>
 <p><a class="btn whatsapp" href="#contact" data-whatsapp-placeholder>Request setup on WhatsApp</a></p>
 </div></section>
 
@@ -193,8 +222,8 @@ footer{background:#03121D;color:#AFC3CF;padding:36px 0;font-size:15px} footer st
 </div></section>
 
 <section id="contact"><div class="wrap"><div class="contact">
-<h2>Talk to us on WhatsApp</h2>
-<p>Tell us your work and we will suggest the right tool, pack or custom setup. WhatsApp number to be added here.</p>
+<h2>Your work, done faster from today.</h2>
+<p>Tell us your work and we will suggest the right tool, pack or custom setup. Email: <a href="mailto:kitora@novarisgroup.in" style="color:#fff;font-weight:700">kitora@novarisgroup.in</a> · WhatsApp number to be added here.</p>
 <a class="btn whatsapp" href="#contact" data-whatsapp-placeholder aria-label="WhatsApp contact placeholder — number to be added">Talk to us on WhatsApp</a>
 </div></div></section>
 </main>
