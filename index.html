@@ -373,6 +373,7 @@ dialog::backdrop{background:rgba(5,28,44,.6)}
 .lead-body .field{margin-bottom:16px}
 .lead-body .field label{font-size:14px}
 .lead-body .field small{display:block;color:var(--muted);font-weight:500;margin-top:5px}
+.phone-row{display:flex;gap:8px}.phone-row select{flex:0 0 44%;min-width:0}.phone-row input{flex:1;min-width:0}
 .lead-body [aria-invalid="true"]{border-color:#B3261E!important}
 .lead-consent{display:flex;gap:12px;align-items:flex-start;background:var(--canvas-alt);border:1px solid var(--border);padding:16px;margin:4px 0 18px;font-size:14px}
 .lead-consent input{width:22px;height:22px;flex:0 0 auto;margin-top:1px;accent-color:var(--accent)}
@@ -2217,13 +2218,13 @@ route();
         <div class="lead-grid">
           <div class="field"><label for="leadName">Full name *</label><input id="leadName" name="full_name" type="text" autocomplete="name" required placeholder="Your full name"></div>
           <div class="field"><label for="leadEmail">Email address *</label><input id="leadEmail" name="email" type="email" autocomplete="email" required placeholder="name@company.com"></div>
-          <div class="field"><label for="leadPhone">WhatsApp / phone *</label><input id="leadPhone" name="whatsapp_phone" type="tel" autocomplete="tel" required placeholder="+966 5X XXX XXXX"><small>Include country code.</small></div>
+          <div class="field"><label for="leadPhoneCode">WhatsApp / phone *</label><div class="phone-row"><select id="leadPhoneCode" name="phone_country_code" autocomplete="tel-country-code" required aria-label="Mobile country code"></select><input id="leadPhone" name="phone_number" type="tel" autocomplete="tel-national" inputmode="tel" required placeholder="5X XXX XXXX" aria-label="Mobile number"></div><small>Select your country code, then enter your number. Type to search the list.</small></div>
           <div class="field"><label for="leadRole">Job role — what exactly do you do? *</label><input id="leadRole" name="job_role" type="text" autocomplete="organization-title" required placeholder="Example: Sales Supervisor, shop owner, student"></div>
           <div class="field"><label for="leadCompany">Company / organisation *</label><input id="leadCompany" name="company" type="text" autocomplete="organization" required placeholder="Company name, or write: None"></div>
           <div class="field"><label for="leadCompanyType">Company type *</label><select id="leadCompanyType" name="company_type" required>
             <option value="">Select one</option><option>FMCG brand</option><option>Distributor</option><option>Retail shop</option><option>Sales team</option><option>Other</option>
           </select></div>
-          <div class="field"><label for="leadCountry">Country *</label><input id="leadCountry" name="country" type="text" autocomplete="country-name" required placeholder="Where you live / work"></div>
+          <div class="field"><label for="leadCountry">Country *</label><select id="leadCountry" name="country" autocomplete="country-name" required></select><small>Select where you live / work. Type to search.</small></div>
           <div class="field"><label for="leadCity">City *</label><input id="leadCity" name="city" type="text" autocomplete="address-level2" required placeholder="Your city"></div>
           <div class="field lead-wide"><label for="leadInterest">I am interested in *</label><select id="leadInterest" name="interest" required>
             <option value="">Select one</option><option>Training</option><option>Retail audit</option><option>Kitora tools</option><option>Job</option><option>Other</option>
@@ -2266,11 +2267,40 @@ route();
   }
   function field(id){return document.getElementById(id);}
   function clean(v){return String(v||"").trim().replace(/\s+/g," ");}
+  /* [country, dial code, ISO] — full world list, populated into both selects. */
+  var COUNTRIES=[["Afghanistan","+93","AF"],["Åland Islands","+358","AX"],["Albania","+355","AL"],["Algeria","+213","DZ"],["American Samoa","+1684","AS"],["Andorra","+376","AD"],["Angola","+244","AO"],["Anguilla","+1264","AI"],["Antarctica","+672","AQ"],["Antigua & Barbuda","+1268","AG"],["Argentina","+54","AR"],["Armenia","+374","AM"],["Aruba","+297","AW"],["Australia","+61","AU"],["Austria","+43","AT"],["Azerbaijan","+994","AZ"],["Bahamas","+1242","BS"],["Bahrain","+973","BH"],["Bangladesh","+880","BD"],["Barbados","+1246","BB"],["Belarus","+375","BY"],["Belgium","+32","BE"],["Belize","+501","BZ"],["Benin","+229","BJ"],["Bermuda","+1441","BM"],["Bhutan","+975","BT"],["Bolivia","+591","BO"],["Bonaire","+599","BQ"],["Bosnia & Herzegovina","+387","BA"],["Botswana","+267","BW"],["Brazil","+55","BR"],["British Indian Ocean Territory","+246","IO"],["British Virgin Islands","+1284","VG"],["Brunei","+673","BN"],["Bulgaria","+359","BG"],["Burkina Faso","+226","BF"],["Burundi","+257","BI"],["Cambodia","+855","KH"],["Cameroon","+237","CM"],["Canada","+1","CA"],["Cape Verde","+238","CV"],["Cayman Islands","+1345","KY"],["Central African Republic","+236","CF"],["Chad","+235","TD"],["Chile","+56","CL"],["China","+86","CN"],["Christmas Island","+61","CX"],["Cocos (Keeling) Islands","+61","CC"],["Colombia","+57","CO"],["Comoros","+269","KM"],["Congo","+242","CG"],["Cook Islands","+682","CK"],["Costa Rica","+506","CR"],["Côte d’Ivoire","+225","CI"],["Croatia","+385","HR"],["Cuba","+53","CU"],["Curacao","+599","CW"],["Cyprus","+357","CY"],["Czechia","+420","CZ"],["Denmark","+45","DK"],["Djibouti","+253","DJ"],["Dominica","+1767","DM"],["Dominican Republic","+1809","DO"],["DR Congo","+243","CD"],["Ecuador","+593","EC"],["Egypt","+20","EG"],["El Salvador","+503","SV"],["Equatorial Guinea","+240","GQ"],["Eritrea","+291","ER"],["Estonia","+372","EE"],["Eswatini","+268","SZ"],["Ethiopia","+251","ET"],["Falkland Islands","+500","FK"],["Faroe Islands","+298","FO"],["Fiji","+679","FJ"],["Finland","+358","FI"],["France","+33","FR"],["French Guiana","+594","GF"],["French Polynesia","+689","PF"],["Gabon","+241","GA"],["Gambia","+220","GM"],["Georgia","+995","GE"],["Germany","+49","DE"],["Ghana","+233","GH"],["Gibraltar","+350","GI"],["Greece","+30","GR"],["Greenland","+299","GL"],["Grenada","+1473","GD"],["Guadeloupe","+590","GP"],["Guam","+1671","GU"],["Guatemala","+502","GT"],["Guernsey","+44","GG"],["Guinea","+224","GN"],["Guinea-Bissau","+245","GW"],["Guyana","+592","GY"],["Haiti","+509","HT"],["Honduras","+504","HN"],["Hong Kong SAR China","+852","HK"],["Hungary","+36","HU"],["Iceland","+354","IS"],["India","+91","IN"],["Indonesia","+62","ID"],["Iran","+98","IR"],["Iraq","+964","IQ"],["Ireland","+353","IE"],["Isle of Man","+44","IM"],["Israel","+972","IL"],["Italy","+39","IT"],["Jamaica","+1876","JM"],["Japan","+81","JP"],["Jersey","+44","JE"],["Jordan","+962","JO"],["Kazakhstan","+7","KZ"],["Kenya","+254","KE"],["Kiribati","+686","KI"],["Kosovo","+383","XK"],["Kuwait","+965","KW"],["Kyrgyzstan","+996","KG"],["Laos","+856","LA"],["Latvia","+371","LV"],["Lebanon","+961","LB"],["Lesotho","+266","LS"],["Liberia","+231","LR"],["Libya","+218","LY"],["Liechtenstein","+423","LI"],["Lithuania","+370","LT"],["Luxembourg","+352","LU"],["Macao SAR China","+853","MO"],["Madagascar","+261","MG"],["Malawi","+265","MW"],["Malaysia","+60","MY"],["Maldives","+960","MV"],["Mali","+223","ML"],["Malta","+356","MT"],["Marshall Islands","+692","MH"],["Martinique","+596","MQ"],["Mauritania","+222","MR"],["Mauritius","+230","MU"],["Mayotte","+262","YT"],["Mexico","+52","MX"],["Micronesia","+691","FM"],["Moldova","+373","MD"],["Monaco","+377","MC"],["Mongolia","+976","MN"],["Montenegro","+382","ME"],["Montserrat","+1664","MS"],["Morocco","+212","MA"],["Mozambique","+258","MZ"],["Myanmar (Burma)","+95","MM"],["Namibia","+264","NA"],["Nauru","+674","NR"],["Nepal","+977","NP"],["Netherlands","+31","NL"],["New Caledonia","+687","NC"],["New Zealand","+64","NZ"],["Nicaragua","+505","NI"],["Niger","+227","NE"],["Nigeria","+234","NG"],["Niue","+683","NU"],["Norfolk Island","+672","NF"],["North Korea","+850","KP"],["North Macedonia","+389","MK"],["Northern Mariana Islands","+1670","MP"],["Norway","+47","NO"],["Oman","+968","OM"],["Pakistan","+92","PK"],["Palestine","+970","PS"],["Panama","+507","PA"],["Papua New Guinea","+675","PG"],["Paraguay","+595","PY"],["Peru","+51","PE"],["Philippines","+63","PH"],["Pitcairn Islands","+64","PN"],["Poland","+48","PL"],["Portugal","+351","PT"],["Puerto Rico","+1787","PR"],["Qatar","+974","QA"],["Réunion","+262","RE"],["Romania","+40","RO"],["Russia","+7","RU"],["Rwanda","+250","RW"],["Saint Barthelemy","+590","BL"],["Saint Helena","+290","SH"],["Saint Martin","+590","MF"],["Samoa","+685","WS"],["San Marino","+378","SM"],["São Tomé & Príncipe","+239","ST"],["Saudi Arabia","+966","SA"],["Senegal","+221","SN"],["Serbia","+381","RS"],["Seychelles","+248","SC"],["Sierra Leone","+232","SL"],["Singapore","+65","SG"],["Sint Maarten","+1721","SX"],["Slovakia","+421","SK"],["Slovenia","+386","SI"],["Solomon Islands","+677","SB"],["Somalia","+252","SO"],["South Africa","+27","ZA"],["South Georgia","+500","GS"],["South Korea","+82","KR"],["South Sudan","+211","SS"],["Spain","+34","ES"],["Sri Lanka","+94","LK"],["St. Kitts & Nevis","+1869","KN"],["St. Lucia","+1758","LC"],["St. Pierre & Miquelon","+508","PM"],["St. Vincent & Grenadines","+1784","VC"],["Sudan","+249","SD"],["Suriname","+597","SR"],["Svalbard & Jan Mayen","+47","SJ"],["Sweden","+46","SE"],["Switzerland","+41","CH"],["Syria","+963","SY"],["Taiwan","+886","TW"],["Tajikistan","+992","TJ"],["Tanzania","+255","TZ"],["Thailand","+66","TH"],["Timor-Leste","+670","TL"],["Togo","+228","TG"],["Tokelau","+690","TK"],["Tonga","+676","TO"],["Trinidad & Tobago","+1868","TT"],["Tunisia","+216","TN"],["Türkiye","+90","TR"],["Turkmenistan","+993","TM"],["Turks & Caicos Islands","+1649","TC"],["Tuvalu","+688","TV"],["U.S. Virgin Islands","+1340","VI"],["Uganda","+256","UG"],["Ukraine","+380","UA"],["United Arab Emirates","+971","AE"],["United Kingdom","+44","GB"],["United States","+1","US"],["Uruguay","+598","UY"],["US Minor Outlying Islands","+1","UM"],["Uzbekistan","+998","UZ"],["Vanuatu","+678","VU"],["Vatican City","+379","VA"],["Venezuela","+58","VE"],["Vietnam","+84","VN"],["Wallis & Futuna","+681","WF"],["Western Sahara","+212","EH"],["Yemen","+967","YE"],["Zambia","+260","ZM"],["Zimbabwe","+263","ZW"]];
+  function populateCountries(){
+    var countrySel=field("leadCountry"),codeSel=field("leadPhoneCode");
+    if(!countrySel||!codeSel||countrySel.options.length)return;
+    var pinned=["SA","IN","AE","QA","KW","OM","BH","GB","US"];
+    function opt(sel,value,text){var o=document.createElement("option");o.value=value;o.textContent=text;sel.appendChild(o);}
+    pinned.forEach(function(iso){
+      var c=COUNTRIES.filter(function(x){return x[2]===iso;})[0];
+      if(c){opt(countrySel,c[0],c[0]);opt(codeSel,c[1],c[1]+" "+c[0]);}
+    });
+    var sepC=document.createElement("option");sepC.disabled=true;sepC.textContent="— All countries —";countrySel.appendChild(sepC);
+    var sepP=document.createElement("option");sepP.disabled=true;sepP.textContent="— All country codes —";codeSel.appendChild(sepP);
+    COUNTRIES.forEach(function(c){opt(countrySel,c[0],c[0]);opt(codeSel,c[1],c[1]+" "+c[0]);});
+    countrySel.value="Saudi Arabia";
+    codeSel.value="+966";
+    countrySel.addEventListener("change",function(){
+      var c=COUNTRIES.filter(function(x){return x[0]===countrySel.value;})[0];
+      if(c)codeSel.value=c[1];
+    });
+  }
+  populateCountries();
   function collect(){
+    var code=field("leadPhoneCode").value;
+    var number=clean(field("leadPhone").value);
+    var codeDigits=code.replace(/\D/g,"");
+    var typed=number.match(/^\+?(\d{1,4})[\s-](.+)$/);
+    if(typed&&typed[1]===codeDigits)number=typed[2];
     return {
       full_name:clean(field("leadName").value),
       email:clean(field("leadEmail").value),
-      whatsapp_phone:clean(field("leadPhone").value),
+      phone_country_code:code,
+      phone_number:number,
+      whatsapp_phone:(code+" "+number).trim(),
       job_role:clean(field("leadRole").value),
       company:clean(field("leadCompany").value),
       company_type:field("leadCompanyType").value,
@@ -2293,11 +2323,12 @@ route();
     var checks=[
       ["leadName",lead.full_name.length>=2,"Please enter your full name."],
       ["leadEmail",/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email),"Please enter a correct email address."],
-      ["leadPhone",(lead.whatsapp_phone.replace(/\D/g,"").length>=7&&lead.whatsapp_phone.replace(/\D/g,"").length<=15),"Please enter your WhatsApp / phone number with country code."],
+      ["leadPhoneCode",/^\+\d{1,4}$/.test(lead.phone_country_code),"Please select your mobile country code."],
+      ["leadPhone",((lead.phone_number.replace(/\D/g,"").length>=5)&&(lead.whatsapp_phone.replace(/\D/g,"").length<=15)),"Please enter your WhatsApp / phone number."],
       ["leadRole",lead.job_role.length>=2,"Please tell us your job role — what exactly you do."],
       ["leadCompany",lead.company.length>=2,"Please enter your company / organisation, or write None."],
       ["leadCompanyType",!!lead.company_type,"Please select your company type."],
-      ["leadCountry",lead.country.length>=2,"Please enter your country."],
+      ["leadCountry",lead.country.length>=2,"Please select your country."],
       ["leadCity",lead.city.length>=2,"Please enter your city."],
       ["leadInterest",!!lead.interest,"Please select what you are interested in."],
       ["leadConsent",field("leadConsent").checked,"Please tick the consent box so we may contact you."]
@@ -2316,11 +2347,19 @@ route();
       if(!saved)return;
       field("leadName").value=saved.full_name||"";
       field("leadEmail").value=saved.email||"";
-      field("leadPhone").value=saved.whatsapp_phone||"";
+      if(saved.phone_country_code)field("leadPhoneCode").value=saved.phone_country_code;
+      if(saved.phone_number){field("leadPhone").value=saved.phone_number;}
+      else if(saved.whatsapp_phone){
+        var digits=String(saved.whatsapp_phone).replace(/\D/g,""),matched="";
+        COUNTRIES.forEach(function(c){var d=c[1].slice(1);if(digits.indexOf(d)===0&&d.length>matched.length)matched=d;});
+        if(matched){field("leadPhoneCode").value="+"+matched;field("leadPhone").value=digits.slice(matched.length);}
+        else field("leadPhone").value=saved.whatsapp_phone;
+      }
       field("leadRole").value=saved.job_role||"";
       field("leadCompany").value=saved.company||"";
       field("leadCompanyType").value=saved.company_type||"";
-      field("leadCountry").value=saved.country||"";
+      if(saved.country&&COUNTRIES.some(function(c){return c[0]===saved.country;}))field("leadCountry").value=saved.country;
+      if(!saved.phone_country_code&&!saved.whatsapp_phone){var sc=COUNTRIES.filter(function(c){return c[0]===field("leadCountry").value;})[0];if(sc)field("leadPhoneCode").value=sc[1];}
       field("leadCity").value=saved.city||"";
       field("leadInterest").value=saved.interest||"";
       field("leadConsent").checked=saved.consent==="Yes";
@@ -2363,6 +2402,8 @@ route();
       "Full name: "+lead.full_name,
       "Email: "+lead.email,
       "WhatsApp / phone: "+lead.whatsapp_phone,
+      "Phone country code: "+lead.phone_country_code,
+      "Phone number: "+lead.phone_number,
       "Job role: "+lead.job_role,
       "Company / organisation: "+lead.company,
       "Company type: "+lead.company_type,
@@ -2443,6 +2484,8 @@ route();
       "Full name":lead.full_name,
       "Email":lead.email,
       "WhatsApp / phone":lead.whatsapp_phone,
+      "Phone country code":lead.phone_country_code,
+      "Phone number":lead.phone_number,
       "Job role":lead.job_role,
       "Company / organisation":lead.company,
       "Company type":lead.company_type,
