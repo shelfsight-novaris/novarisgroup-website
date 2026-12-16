@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" role="img" aria-label="Kitora D1 — continuous-line K with spreadsheet grid and check. Ready tools. Real work done. A Novaris Group company">
+  <title>Kitora — Ready tools. Real work done.</title>
+  <!-- D1: continuous-line K, lower leg becomes spreadsheet grid box, orange check cell = work done -->
+  <path d="M184 76 L76 136" fill="none" stroke="#051C2C" stroke-width="17" stroke-linecap="round"/>
+  <path d="M64 76 V214" fill="none" stroke="#051C2C" stroke-width="17" stroke-linecap="round"/>
+  <path d="M76 136 L108 152" fill="none" stroke="#051C2C" stroke-width="17" stroke-linecap="round"/>
+  <rect x="108" y="142" width="84" height="72" rx="10" fill="none" stroke="#051C2C" stroke-width="11"/>
+  <path d="M150 142 V214 M108 178 H192" stroke="#051C2C" stroke-width="8"/>
+  <rect x="154" y="182" width="34" height="28" rx="5" fill="#FF7A1A"/>
+  <path d="M161 196 l7 7 l13 -14" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="112" y="146" width="34" height="28" rx="5" fill="#00B8A9"/>
+  <circle cx="184" cy="76" r="12" fill="#FF7A1A"/>
+  <text x="216" y="158" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="116" font-weight="800" letter-spacing="-3" fill="#051C2C">kitora</text>
+  <text x="220" y="212" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="37" font-weight="600" letter-spacing="0.2" fill="#123A52">Ready tools. Real work done.</text>
+  <text x="221" y="262" font-family="Inter, 'Segoe UI', Arial, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="3.4" fill="#5A6B78">A NOVARIS GROUP COMPANY</text>
+</svg>
