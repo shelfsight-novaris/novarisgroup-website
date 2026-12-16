@@ -20,16 +20,16 @@
 <meta name="twitter:description" content="FMCG retail audit, market intelligence, merchandising and sales training videos of all kinds. Follow @novaris.shelfsight for daily comedy shelf-issue reels.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://novarisgroup.in/#organization","name":"Novaris Group","slogan":"A New Star Rises. The World Follows.","url":"https://novarisgroup.in/","email":"talk.shelfsight@gmail.com","sameAs":["https://www.instagram.com/novaris.shelfsight/"],"subOrganization":[{"@type":"Organization","name":"Kitora","slogan":"Ready tools. Real work done.","url":"https://novarisgroup.in/kitora.html","description":"Ready-to-use Excel sheets and work tools for shops, business owners, sales teams, marketers and professionals."},{"@type":"Organization","name":"ShelfSight","description":"Retail audit, market intelligence, merchandising and sales training for FMCG brands and distributors worldwide, including GCC and Asia. Launch market: Kerala, India.","email":"talk.shelfsight@gmail.com","sameAs":["https://www.instagram.com/novaris.shelfsight/"]} ]},
+{"@type":"Organization","@id":"https://novarisgroup.in/#organization","name":"Novaris Group","slogan":"A New Star Rises. The World Follows.","url":"https://novarisgroup.in/","email":"training@novarisgroup.in","sameAs":["https://www.instagram.com/novaris.shelfsight/"],"subOrganization":[{"@type":"Organization","name":"Kitora","slogan":"Ready tools. Real work done.","url":"https://novarisgroup.in/kitora.html","description":"Ready-to-use Excel sheets and work tools for shops, business owners, sales teams, marketers and professionals."},{"@type":"Organization","name":"ShelfSight","description":"Retail audit, market intelligence, merchandising and sales training for FMCG brands and distributors worldwide, including GCC and Asia. Launch market: Kerala, India.","email":"training@novarisgroup.in","sameAs":["https://www.instagram.com/novaris.shelfsight/"]} ]},
 {"@type":"WebSite","@id":"https://novarisgroup.in/#website","name":"Novaris Group — ShelfSight","url":"https://novarisgroup.in/","publisher":{"@id":"https://novarisgroup.in/#organization"}},
 {"@type":"Course","name":"Sell Smart — FMCG Sales Training","description":"12 modules, 4 levels, 1 day, 6 hours 50 minutes, 70% practice. Sales training videos of all kinds: mindset, field visits, merchandising, pitch, objections, closing, price and promotion, key accounts, traditional trade, distributor management, supervisor coaching, HoReCa, new launches and photo proof.","provider":{"@type":"Organization","name":"ShelfSight — a Novaris Group company"}},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What sales training videos does ShelfSight offer?","acceptedAnswer":{"@type":"Answer","text":"Sell Smart video lessons of all kinds: mindset, the perfect shop visit, beat planning, merchandising and the perfect shelf, pitch, objections, closing, negotiation, price tags and promotion proof, modern trade key accounts, baqala and traditional trade, distributor management, supervisor coaching, HoReCa selling, new product launches, personal brand, and photo proof with honest reporting."}},
-{"@type":"Question","name":"Are the ShelfSight training videos free to watch?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 20 sales training videos on this website play free, with narration, captions, chapters and a field practice task for every lesson. The videos can also be downloaded in two parts and shared with your team. Enrolled teams open the full Sell Smart library after login."}},
+{"@type":"Question","name":"Are the ShelfSight training videos free to watch?","acceptedAnswer":{"@type":"Answer","text":"Yes. Register once with your professional details, then the 20 sales training videos on this website play free on this device, with narration, captions, chapters and a field practice task for every lesson. The videos can also be downloaded in two parts and shared with your team. Enrolled teams open the full Sell Smart library after login."}},
 {"@type":"Question","name":"Who is Sell Smart sales training for?","acceptedAnswer":{"@type":"Answer","text":"Field reps, merchandisers, supervisors, distributor teams and salespeople in FMCG — 4 tracks by role, 4 levels, 12 modules, ending in a ShelfSight certificate of completion with its level."}},
 {"@type":"Question","name":"Where does ShelfSight work?","acceptedAnswer":{"@type":"Answer","text":"ShelfSight is the first company of Novaris Group, Riyadh, and works for FMCG brands and distributors worldwide, including GCC and Asia. The launch market is Kerala, India. Markets are agreed on enquiry."}},
 {"@type":"Question","name":"How does the training connect to the retail audit?","acceptedAnswer":{"@type":"Answer","text":"Training is matched to what the audit finds, practised in the field, and checked by the next audit. Every finding has a photo, and every fix has a re-audit photo."}},
-{"@type":"Question","name":"How do I enrol my team or book a meeting?","acceptedAnswer":{"@type":"Answer","text":"Use the Book a meeting form on this website or email talk.shelfsight@gmail.com. You can also start with proof: a free sample audit of 50 to 100 outlets."}}]}
+{"@type":"Question","name":"How do I enrol my team or book a meeting?","acceptedAnswer":{"@type":"Answer","text":"Use the Book a meeting form on this website or email training@novarisgroup.in. You can also start with proof: a free sample audit of 50 to 100 outlets."}}]}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -357,6 +357,34 @@ dialog::backdrop{background:rgba(5,28,44,.6)}
 .faq summary{font-weight:800;font-size:18px;padding:16px 0;cursor:pointer}
 .faq details p{padding:0 0 20px;color:var(--muted);max-width:760px}
 .hero-ig{display:inline-block;margin-top:14px;color:#FFFFFF;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* lead gate before training videos */
+.lead-gate[hidden]{display:none!important}
+.lead-gate{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-start;justify-content:center;padding:18px;overflow-y:auto;background:rgba(5,28,44,.82)}
+.lead-card{background:#fff;color:var(--ink);width:100%;max-width:860px;margin:auto;border-radius:4px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.lead-head{background:var(--navy);color:#fff;padding:28px 28px 24px;position:relative}
+.lead-head .eyebrow{color:var(--accent-tint);margin-bottom:10px}
+.lead-head h2{color:#fff;margin:0 44px 10px 0;font-size:30px}
+.lead-head p{color:#D9E8FC;max-width:680px}
+.lead-close{position:absolute;top:16px;right:16px;width:44px;height:44px;border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;font-size:24px;line-height:1;cursor:pointer;border-radius:2px}
+.lead-body{padding:26px 28px 28px}
+.lead-grid{display:grid;gap:0 18px}
+@media(min-width:720px){.lead-grid{grid-template-columns:1fr 1fr}.lead-wide{grid-column:1/-1}}
+.lead-body .field{margin-bottom:16px}
+.lead-body .field label{font-size:14px}
+.lead-body .field small{display:block;color:var(--muted);font-weight:500;margin-top:5px}
+.lead-body [aria-invalid="true"]{border-color:#B3261E!important}
+.lead-consent{display:flex;gap:12px;align-items:flex-start;background:var(--canvas-alt);border:1px solid var(--border);padding:16px;margin:4px 0 18px;font-size:14px}
+.lead-consent input{width:22px;height:22px;flex:0 0 auto;margin-top:1px;accent-color:var(--accent)}
+.lead-privacy{font-size:13px;color:var(--muted);margin-top:14px}
+.lead-status{border:2px solid var(--accent);background:var(--accent-tint);color:var(--navy);padding:15px 16px;margin-bottom:18px;font-weight:600}
+.lead-status.error{border-color:#B3261E;background:#FDECEA;color:#7A1A14}
+.lead-status.warning{border-color:#9A6B00;background:#FFF4CC;color:#5C4300}
+.lead-actions{display:flex;flex-wrap:wrap;gap:12px}
+.lead-actions .btn{flex:1 1 240px}
+.lead-actions .btn[disabled]{opacity:.65;cursor:wait}
+body.lead-open{overflow:hidden}
+@media(max-width:560px){.lead-gate{padding:0}.lead-card{margin:0;min-height:100%}.lead-head,.lead-body{padding-left:20px;padding-right:20px}.lead-head h2{font-size:26px}}
 </style>
 </head>
 <body>
@@ -812,7 +840,7 @@ dialog::backdrop{background:rgba(5,28,44,.6)}
   </div>
   <div class="card" style="margin-top:44px;border:2px solid var(--ink)">
     <h3 style="font-size:24px">Talk to Novaris Group / ShelfSight</h3>
-    <p class="muted" style="margin-top:10px">Email <a href="mailto:talk.shelfsight@gmail.com">talk.shelfsight@gmail.com</a> · Instagram <a href="https://www.instagram.com/novaris.shelfsight/" target="_blank" rel="noopener">@novaris.shelfsight</a> · <a href="https://novarisgroup.in" target="_blank" rel="noopener">novarisgroup.in</a></p>
+    <p class="muted" style="margin-top:10px">Email <a href="mailto:training@novarisgroup.in">training@novarisgroup.in</a> · Instagram <a href="https://www.instagram.com/novaris.shelfsight/" target="_blank" rel="noopener">@novaris.shelfsight</a> · <a href="https://novarisgroup.in" target="_blank" rel="noopener">novarisgroup.in</a></p>
     <div class="cta-row"><a class="btn btn-primary" href="#enquiry">Book a meeting</a><a class="btn btn-secondary" href="#videos">Watch sales training videos</a><a class="btn btn-secondary" href="#" data-asset-link="brochure" download="novaris-group-brochure.pdf">Download Brochure</a></div>
     <p class="small muted" style="margin-top:16px">Work is covered by NDA. Reports go to the board only.</p>
   </div>
@@ -1408,11 +1436,11 @@ dialog::backdrop{background:rgba(5,28,44,.6)}
 <section class="band alt"><div class="wrap faq">
   <h2>Sales training video questions</h2>
   <details><summary>What sales training videos does ShelfSight offer?</summary><p>Sell Smart video lessons of all kinds: mindset, the perfect shop visit, beat planning, merchandising and the perfect shelf, pitch, objections, closing, negotiation, price tags and promotion proof, modern trade key accounts, baqala and traditional trade, distributor management, supervisor coaching, HoReCa selling, new product launches, personal brand, and photo proof with honest reporting.</p></details>
-  <details><summary>Are the ShelfSight training videos free to watch?</summary><p>Yes. The 20 sales training videos on this website play free, with narration, captions, chapters and a field practice task for every lesson. The videos can also be downloaded in two parts and shared with your team. Enrolled teams open the full Sell Smart library after login.</p></details>
+  <details><summary>Are the ShelfSight training videos free to watch?</summary><p>Yes. Register once with your professional details, then the 20 sales training videos on this website play free on this device, with narration, captions, chapters and a field practice task for every lesson. The videos can also be downloaded in two parts and shared with your team. Enrolled teams open the full Sell Smart library after login.</p></details>
   <details><summary>Who is Sell Smart sales training for?</summary><p>Field reps, merchandisers, supervisors, distributor teams and salespeople in FMCG — 4 tracks by role, 4 levels, 12 modules, ending in a ShelfSight certificate of completion with its level.</p></details>
   <details><summary>Where does ShelfSight work?</summary><p>ShelfSight is the first company of Novaris Group, Riyadh, and works for FMCG brands and distributors worldwide, including GCC and Asia. The launch market is Kerala, India. Markets are agreed on enquiry.</p></details>
   <details><summary>How does the training connect to the retail audit?</summary><p>Training is matched to what the audit finds, practised in the field, and checked by the next audit. Every finding has a photo, and every fix has a re-audit photo.</p></details>
-  <details><summary>How do I enrol my team or book a meeting?</summary><p>Use the Book a meeting form on this website or email talk.shelfsight@gmail.com. You can also start with proof: a free sample audit of 50 to 100 outlets.</p></details>
+  <details><summary>How do I enrol my team or book a meeting?</summary><p>Use the Book a meeting form on this website or email training@novarisgroup.in. You can also start with proof: a free sample audit of 50 to 100 outlets.</p></details>
   <div class="cta-row"><a class="btn btn-primary" href="#enquiry" data-service="Training">Enrol my team</a><a class="btn btn-secondary" href="#report">See a sample report</a></div>
   <p style="margin-top:20px" class="small muted">Also see: <a href="#training">Sell Smart training</a> · <a href="#problems">Problems we solve</a> · <a href="#packages">Packages</a> · <a href="https://www.instagram.com/novaris.shelfsight/" target="_blank" rel="noopener">Instagram @novaris.shelfsight</a></p>
 </div></section>
@@ -1534,7 +1562,7 @@ dialog::backdrop{background:rgba(5,28,44,.6)}
           <li><a href="#videos">Sales Training Videos</a></li>
           <li><a href="#contact">Contact</a></li>
           <li><a href="https://www.instagram.com/novaris.shelfsight/" target="_blank" rel="noopener">Instagram @novaris.shelfsight</a></li>
-          <li><a href="mailto:talk.shelfsight@gmail.com">talk.shelfsight@gmail.com</a></li>
+          <li><a href="mailto:training@novarisgroup.in">training@novarisgroup.in</a></li>
           <li><a href="https://novarisgroup.in" target="_blank" rel="noopener">novarisgroup.in</a></li>
         </ul>
       </div>
@@ -1553,7 +1581,7 @@ dialog::backdrop{background:rgba(5,28,44,.6)}
       <h3>Need help?</h3>
       <button class="help-dismiss" id="helpClose" aria-label="Close help">Close</button>
     </div>
-    <p class="muted small">Email us at <a href="mailto:talk.shelfsight@gmail.com">talk.shelfsight@gmail.com</a></p>
+    <p class="muted small">Email us at <a href="mailto:training@novarisgroup.in">training@novarisgroup.in</a></p>
     <p style="margin-top:14px"><a class="btn btn-primary btn-sm" href="#enquiry" style="width:100%">Book a meeting</a></p>
     <p class="small muted" style="margin-top:14px">Your enquiry is treated as confidential.</p>
     <p style="margin-top:10px"><button class="help-dismiss" id="helpHide">Hide this button</button></p>
@@ -1916,7 +1944,7 @@ function watchVideo(i,scroll){
 }
 function videoCard(v,i){
   return '<article class="video-card" data-video-card="'+i+'">'+
-  '<button type="button" class="video-thumb" data-watch="'+i+'" aria-label="Watch: '+v[0]+'"><img src="assets/posters/lesson-'+(i+1<10?"0":"")+(i+1)+'.jpg" alt="Lesson '+(i+1)+': '+v[0]+' — ShelfSight Sell Smart training" width="800" height="450" loading="lazy" decoding="async"><span class="play-badge">▶ Watch free</span><span class="dur-badge">1 min video</span></button>'+
+  '<button type="button" class="video-thumb" data-watch="'+i+'" aria-label="Watch: '+v[0]+'"><img src="assets/posters/lesson-'+(i+1<10?"0":"")+(i+1)+'.jpg" alt="Lesson '+(i+1)+': '+v[0]+' — ShelfSight Sell Smart training" width="800" height="450" loading="lazy" decoding="async"><span class="play-badge">▶ Register &amp; watch free</span><span class="dur-badge">1 min video</span></button>'+
   '<div class="vc-body"><span class="kind-tag">'+v[1]+'</span><h3>'+v[0]+'</h3><p class="muted small">'+v[6]+'</p>'+
   '<p class="meta" style="margin:12px 0 16px">'+v[2]+' track · Level '+v[3]+(videoDone[i]?' · <strong>Completed ✓</strong>':'')+'</p>'+
   '<a class="btn btn-primary btn-sm" href="#videos" data-watch="'+i+'">Watch this lesson</a></div></article>';
@@ -2065,12 +2093,12 @@ enquiryEl.innerHTML=
 '<div class="field"><label for="f-service">Service</label><select id="f-service">'+SERVICES.map(function(s){return "<option>"+s+"</option>"}).join("")+"</select></div>"+
 '<div class="field"><label for="f-message">Your problem in one line</label><textarea id="f-message"></textarea></div>'+
 '<div class="form-error" id="enquiryError" hidden role="alert"></div>'+
-'<p style="margin-bottom:16px">This opens your email app with your enquiry ready to send to talk.shelfsight@gmail.com. We reply to every enquiry.</p>'+
+'<p style="margin-bottom:16px">This opens your email app with your enquiry ready to send to training@novarisgroup.in. We reply to every enquiry.</p>'+
 '<div class="cta-row" style="margin-top:0"><button class="btn btn-primary" type="submit">Prepare my enquiry</button>'+
 '<button class="btn btn-secondary" type="button" id="copyEnquiry">Copy enquiry</button></div>'+
 '<div class="form-ok" id="enquiryDone" hidden>Your enquiry is ready in your email app — press Send there. If your email app did not open, copy the text below.</div>'+
 '<div class="field" id="enquiryTextWrap" hidden style="margin-top:20px"><label for="enquiryText">Your enquiry text</label><textarea id="enquiryText" readonly></textarea></div>'+
-'<p class="small muted" style="margin-top:18px">Your enquiry is treated as confidential. Email: <a href="mailto:talk.shelfsight@gmail.com">talk.shelfsight@gmail.com</a></p>'+
+'<p class="small muted" style="margin-top:18px">Your enquiry is treated as confidential. Email: <a href="mailto:training@novarisgroup.in">training@novarisgroup.in</a></p>'+
 "</form>";
 function enquiryText(){
   var v=function(id){return document.getElementById(id).value.trim()};
@@ -2094,7 +2122,7 @@ enquiryEl.querySelector("#enquiryForm").addEventListener("submit",function(e){
   $("#enquiryText").value=text;
   $("#enquiryTextWrap").hidden=false;
   $("#enquiryDone").hidden=false;
-  var mailLink=document.createElement("a");mailLink.href="mailto:talk.shelfsight@gmail.com?subject="+encodeURIComponent("Enquiry — "+$("#f-service").value)+"&body="+encodeURIComponent(text);document.body.appendChild(mailLink);mailLink.click();mailLink.remove();
+  var mailLink=document.createElement("a");mailLink.href="mailto:training@novarisgroup.in?subject="+encodeURIComponent("Enquiry — "+$("#f-service").value)+"&body="+encodeURIComponent(text);document.body.appendChild(mailLink);mailLink.click();mailLink.remove();
 });
 enquiryEl.querySelector("#copyEnquiry").addEventListener("click",function(){
   var text=enquiryText();
@@ -2170,6 +2198,304 @@ function route(){
 }
 window.addEventListener("hashchange",route);
 route();
+})();
+</script>
+
+<!-- LEAD GATE: one-time registration before training videos -->
+<div class="lead-gate" id="leadGate" hidden role="dialog" aria-modal="true" aria-labelledby="leadGateTitle" aria-describedby="leadGateIntro">
+  <div class="lead-card">
+    <div class="lead-head">
+      <button type="button" class="lead-close" id="leadGateClose" aria-label="Close registration">&times;</button>
+      <p class="eyebrow">ShelfSight · Sell Smart Training</p>
+      <h2 id="leadGateTitle">Register once. Watch free.</h2>
+      <p id="leadGateIntro">Tell us who you are and what you do. After this one-time registration, all training videos open on this device.</p>
+    </div>
+    <div class="lead-body">
+      <div class="lead-status" id="leadGateStatus" hidden role="alert"></div>
+      <form id="leadGateForm" novalidate>
+        <input type="text" name="_honey" id="leadHoney" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <div class="lead-grid">
+          <div class="field"><label for="leadName">Full name *</label><input id="leadName" name="full_name" type="text" autocomplete="name" required placeholder="Your full name"></div>
+          <div class="field"><label for="leadEmail">Email address *</label><input id="leadEmail" name="email" type="email" autocomplete="email" required placeholder="name@company.com"></div>
+          <div class="field"><label for="leadPhone">WhatsApp / phone *</label><input id="leadPhone" name="whatsapp_phone" type="tel" autocomplete="tel" required placeholder="+966 5X XXX XXXX"><small>Include country code.</small></div>
+          <div class="field"><label for="leadRole">Job role — what exactly do you do? *</label><input id="leadRole" name="job_role" type="text" autocomplete="organization-title" required placeholder="Example: Sales Supervisor, shop owner, student"></div>
+          <div class="field"><label for="leadCompany">Company / organisation *</label><input id="leadCompany" name="company" type="text" autocomplete="organization" required placeholder="Company name, or write: None"></div>
+          <div class="field"><label for="leadCompanyType">Company type *</label><select id="leadCompanyType" name="company_type" required>
+            <option value="">Select one</option><option>FMCG brand</option><option>Distributor</option><option>Retail shop</option><option>Sales team</option><option>Other</option>
+          </select></div>
+          <div class="field"><label for="leadCountry">Country *</label><input id="leadCountry" name="country" type="text" autocomplete="country-name" required placeholder="Where you live / work"></div>
+          <div class="field"><label for="leadCity">City *</label><input id="leadCity" name="city" type="text" autocomplete="address-level2" required placeholder="Your city"></div>
+          <div class="field lead-wide"><label for="leadInterest">I am interested in *</label><select id="leadInterest" name="interest" required>
+            <option value="">Select one</option><option>Training</option><option>Retail audit</option><option>Kitora tools</option><option>Job</option><option>Other</option>
+          </select></div>
+        </div>
+        <label class="lead-consent" for="leadConsent"><input id="leadConsent" name="consent" type="checkbox" required><span>I agree that Novaris Group, ShelfSight and Kitora may contact me about training, retail audit and ready work tools. *</span></label>
+        <div class="lead-actions">
+          <button class="btn btn-primary" id="leadSubmit" type="submit">Register &amp; watch free</button>
+          <a class="btn btn-secondary" id="leadEmailFallback" href="#" hidden>Send details by email instead</a>
+          <button class="btn btn-secondary" id="leadContinue" type="button" hidden>Continue to video</button>
+        </div>
+        <p class="lead-privacy">Privacy: your details are used only to contact you about Novaris Group, ShelfSight and Kitora. We do not sell your details.</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Lead gate: one-time registration before any Sell Smart lesson plays. */
+(function(){
+  "use strict";
+  var ENDPOINT="https://formsubmit.co/ajax/training@novarisgroup.in";
+  var UNLOCK_KEY="novaris_lead_unlocked_v1";
+  var LEAD_KEY="novaris_lead_v1";
+  var gate=document.getElementById("leadGate");
+  var form=document.getElementById("leadGateForm");
+  var statusBox=document.getElementById("leadGateStatus");
+  var submitBtn=document.getElementById("leadSubmit");
+  var emailFallback=document.getElementById("leadEmailFallback");
+  var continueBtn=document.getElementById("leadContinue");
+  var closeBtn=document.getElementById("leadGateClose");
+  var pendingEl=null,lastFocus=null,submitting=false,activationPending=false;
+
+  function isUnlocked(){try{return localStorage.getItem(UNLOCK_KEY)==="1";}catch(e){return false;}}
+  function saveLocal(lead,unlock){
+    try{
+      localStorage.setItem(LEAD_KEY,JSON.stringify(lead));
+      if(unlock)localStorage.setItem(UNLOCK_KEY,"1");
+    }catch(e){}
+  }
+  function field(id){return document.getElementById(id);}
+  function clean(v){return String(v||"").trim().replace(/\s+/g," ");}
+  function collect(){
+    return {
+      full_name:clean(field("leadName").value),
+      email:clean(field("leadEmail").value),
+      whatsapp_phone:clean(field("leadPhone").value),
+      job_role:clean(field("leadRole").value),
+      company:clean(field("leadCompany").value),
+      company_type:field("leadCompanyType").value,
+      country:clean(field("leadCountry").value),
+      city:clean(field("leadCity").value),
+      interest:field("leadInterest").value,
+      consent:field("leadConsent").checked?"Yes":"No",
+      requested_lesson:pendingEl?(pendingEl.getAttribute("aria-label")||clean(pendingEl.textContent)||"Training video"):"Training video",
+      source_page:window.location.href,
+      submitted_at:new Date().toISOString()
+    };
+  }
+  function setStatus(message,type){
+    statusBox.textContent=message||"";
+    statusBox.className="lead-status"+(type?" "+type:"");
+    statusBox.hidden=!message;
+  }
+  function markInvalid(el,bad){if(el)el.setAttribute("aria-invalid",bad?"true":"false");}
+  function validate(lead){
+    var checks=[
+      ["leadName",lead.full_name.length>=2,"Please enter your full name."],
+      ["leadEmail",/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email),"Please enter a correct email address."],
+      ["leadPhone",(lead.whatsapp_phone.replace(/\D/g,"").length>=7&&lead.whatsapp_phone.replace(/\D/g,"").length<=15),"Please enter your WhatsApp / phone number with country code."],
+      ["leadRole",lead.job_role.length>=2,"Please tell us your job role — what exactly you do."],
+      ["leadCompany",lead.company.length>=2,"Please enter your company / organisation, or write None."],
+      ["leadCompanyType",!!lead.company_type,"Please select your company type."],
+      ["leadCountry",lead.country.length>=2,"Please enter your country."],
+      ["leadCity",lead.city.length>=2,"Please enter your city."],
+      ["leadInterest",!!lead.interest,"Please select what you are interested in."],
+      ["leadConsent",field("leadConsent").checked,"Please tick the consent box so we may contact you."]
+    ];
+    var firstBad=null,message="";
+    checks.forEach(function(c){
+      var el=field(c[0]);markInvalid(el,!c[1]);
+      if(!c[1]&&!firstBad){firstBad=el;message=c[2];}
+    });
+    if(firstBad){setStatus(message,"error");firstBad.focus();}
+    return !firstBad;
+  }
+  function prefill(){
+    try{
+      var saved=JSON.parse(localStorage.getItem(LEAD_KEY)||"null");
+      if(!saved)return;
+      field("leadName").value=saved.full_name||"";
+      field("leadEmail").value=saved.email||"";
+      field("leadPhone").value=saved.whatsapp_phone||"";
+      field("leadRole").value=saved.job_role||"";
+      field("leadCompany").value=saved.company||"";
+      field("leadCompanyType").value=saved.company_type||"";
+      field("leadCountry").value=saved.country||"";
+      field("leadCity").value=saved.city||"";
+      field("leadInterest").value=saved.interest||"";
+      field("leadConsent").checked=saved.consent==="Yes";
+    }catch(e){}
+  }
+  function openGate(el){
+    pendingEl=el||pendingEl;
+    lastFocus=document.activeElement;
+    activationPending=false;
+    emailFallback.hidden=true;
+    continueBtn.hidden=true;
+    setStatus("","");
+    prefill();
+    gate.hidden=false;
+    document.body.classList.add("lead-open");
+    setTimeout(function(){field("leadName").focus();},40);
+  }
+  function closeGate(){
+    gate.hidden=true;
+    document.body.classList.remove("lead-open");
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+  }
+  function runPending(){
+    var el=pendingEl;pendingEl=null;
+    closeGate();
+    if(!el)return;
+    setTimeout(function(){
+      if(el.id==="lessonVideo"||el.getAttribute("data-scroll")==="video-player"){
+        if(el.getAttribute("data-scroll")==="video-player")el.click();
+        var playBtn=document.getElementById("playBtn");
+        if(playBtn)setTimeout(function(){playBtn.click();},120);
+      }else{
+        el.click();
+      }
+    },60);
+  }
+  function mailtoFor(lead){
+    var lines=[
+      "New Sell Smart training registration","",
+      "Full name: "+lead.full_name,
+      "Email: "+lead.email,
+      "WhatsApp / phone: "+lead.whatsapp_phone,
+      "Job role: "+lead.job_role,
+      "Company / organisation: "+lead.company,
+      "Company type: "+lead.company_type,
+      "Country: "+lead.country,
+      "City: "+lead.city,
+      "Interest: "+lead.interest,
+      "Consent to contact: "+lead.consent,
+      "Requested lesson: "+lead.requested_lesson,
+      "Page: "+lead.source_page
+    ];
+    return "mailto:training@novarisgroup.in?subject="+encodeURIComponent("Sell Smart registration — "+lead.full_name)+"&body="+encodeURIComponent(lines.join("\n"));
+  }
+  function showFallback(lead,canContinue){
+    emailFallback.href=mailtoFor(lead);
+    emailFallback.hidden=false;
+    continueBtn.hidden=!canContinue;
+  }
+
+  /* Intercept every lesson-watch entry point before the site's own handlers run. */
+  document.addEventListener("click",function(e){
+    if(isUnlocked()||!gate.hidden)return;
+    var el=e.target.closest?e.target.closest("[data-watch],#playBtn,[data-chapter],#downloadVideo,[data-scroll='video-player'],#lessonVideo"):null;
+    if(!el)return;
+    e.preventDefault();
+    e.stopPropagation();
+    e.stopImmediatePropagation();
+    var vid=document.getElementById("lessonVideo");
+    if(vid&&!vid.paused)vid.pause();
+    openGate(el);
+  },true);
+
+  /* Native video controls can start playback without a card click: pause and gate it. */
+  document.addEventListener("play",function(e){
+    if(isUnlocked()||!e.target||e.target.id!=="lessonVideo")return;
+    e.target.pause();
+    if(gate.hidden)openGate(e.target);
+  },true);
+
+  closeBtn.addEventListener("click",closeGate);
+  gate.addEventListener("click",function(e){if(e.target===gate)closeGate();});
+  document.addEventListener("keydown",function(e){
+    if(gate.hidden)return;
+    if(e.key==="Escape"){closeGate();return;}
+    if(e.key!=="Tab")return;
+    var focusable=gate.querySelectorAll("button:not([disabled]),a[href]:not([hidden]),input:not([type='hidden']),select,textarea");
+    var list=Array.prototype.filter.call(focusable,function(el){return !el.hidden&&el.offsetParent!==null;});
+    if(!list.length)return;
+    var first=list[0],last=list[list.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
+  });
+
+  continueBtn.addEventListener("click",function(){
+    if(!activationPending)return;
+    var lead=collect();
+    saveLocal(lead,true);
+    runPending();
+  });
+
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(submitting)return;
+    if(field("leadHoney").value)return;
+    var lead=collect();
+    if(!validate(lead))return;
+    saveLocal(lead,false);
+    submitting=true;
+    submitBtn.disabled=true;
+    submitBtn.textContent="Sending…";
+    emailFallback.hidden=true;
+    continueBtn.hidden=true;
+    setStatus("Sending your registration…","");
+
+    var payload={
+      _subject:"New Sell Smart registration — "+lead.full_name+" ("+lead.interest+")",
+      _template:"table",
+      _captcha:"false",
+      "Full name":lead.full_name,
+      "Email":lead.email,
+      "WhatsApp / phone":lead.whatsapp_phone,
+      "Job role":lead.job_role,
+      "Company / organisation":lead.company,
+      "Company type":lead.company_type,
+      "Country":lead.country,
+      "City":lead.city,
+      "Interest":lead.interest,
+      "Consent to contact":lead.consent,
+      "Requested lesson":lead.requested_lesson,
+      "Source page":lead.source_page,
+      "Submitted at":lead.submitted_at
+    };
+
+    fetch(ENDPOINT,{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify(payload)
+    }).then(function(res){
+      return res.text().then(function(text){
+        var data=null;
+        try{data=JSON.parse(text);}catch(err){}
+        return {ok:res.ok,status:res.status,data:data,text:text};
+      });
+    }).then(function(result){
+      var msg=String((result.data&&(result.data.message||result.data.error))||result.text||"");
+      var success=result.ok&&result.data&&(result.data.success===true||result.data.success==="true");
+      if(success){
+        saveLocal(lead,true);
+        setStatus("Thank you. Registration received — opening your video…","");
+        setTimeout(runPending,450);
+        return;
+      }
+      if(/activat/i.test(msg)){
+        /* Honest handling: the mailbox owner must click FormSubmit's activation
+           email once. We do not claim the lead reached the inbox. The visitor
+           can send the same details by email, or continue knowing the details
+           are saved only on this device until activation is completed. */
+        activationPending=true;
+        saveLocal(lead,false);
+        setStatus("Your details are saved on this device, but our email registration needs one-time activation by our team, so this form has not reached our inbox yet. Please tap “Send details by email instead”, or continue to the video.","warning");
+        showFallback(lead,true);
+        return;
+      }
+      setStatus("Sorry — your registration could not be sent. Please check your internet and tap Register again, or send the same details by email.","error");
+      showFallback(lead,false);
+    }).catch(function(){
+      setStatus("Sorry — your registration could not be sent. Please check your internet and tap Register again, or send the same details by email.","error");
+      showFallback(lead,false);
+    }).then(function(){
+      submitting=false;
+      submitBtn.disabled=false;
+      submitBtn.textContent="Register & watch free";
+    });
+  });
 })();
 </script>
 </body>
