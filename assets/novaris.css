@@ -349,3 +349,163 @@ footer{border-top:3px solid;border-image:var(--gold-foil) 1}
 .tool img{border:1px solid var(--line);filter:saturate(.8)}
 .lesson img{filter:saturate(.7) sepia(.08)}
 @media(max-width:760px){section{padding:76px 0}.eyebrow{letter-spacing:.26em}}
+
+/* ============================================================
+   ROYAL CLARITY FIX (Team A) — Muktharali screenshot feedback
+   1 "Companies ▾" not "Menu"  2 logos on ivory plaques, full
+   brand colour, correct size  3 ForgeCrown royal crown
+   4 TalkReach plum/champagne  5 real video player + clean
+   lesson list  6 sales training for all selling
+   ============================================================ */
+:root{--talk:#4B3573;--talk-bright:#C4AEE0;--talk-dark:#2A1D40;
+  --forge:#6E1423;--forge-bright:#D9A08F;--forge-dark:#2B0710}
+/* 1 — Companies button: clear, tappable, royal */
+.menu-btn{min-height:48px;padding:12px 20px;border:1px solid var(--gold-mid);
+  color:var(--gold-bright);font-size:12.5px;letter-spacing:.22em;background:transparent}
+.menu-btn span{color:var(--gold-bright);font-size:14px;letter-spacing:0}
+@media(max-width:760px){.links{border-bottom:2px solid var(--gold-mid)}
+  .links a{font-size:17px;letter-spacing:.14em;padding:15px 0}}
+/* 2 — every company logo on a proper ivory plaque, brand colours untouched */
+.logo-plaque{display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#FDFBF6,#F3EDDD);border:1px solid #C9A227;
+  box-shadow:inset 0 0 0 4px #FBF8F1,inset 0 0 0 5px #E3D5AE,0 14px 34px rgba(0,0,0,.38);
+  width:min(300px,100%);height:118px;padding:16px 22px;margin:20px 0 18px}
+.logo-plaque img{max-width:100%;max-height:86px;width:auto;height:auto;object-fit:contain;filter:none!important}
+.plaque-arm{width:min(330px,100%);height:132px;margin:0 0 30px}
+.plaque-arm img{max-height:100px}
+.brand-logo,.brand-logo.emblem,.arm-logo{max-height:none;margin:0;filter:none}
+/* 5 — proper video player: large 16:9, poster image inside, big play */
+.player-shell{position:relative;width:100%;aspect-ratio:16/9;background:#000;
+  margin-top:26px;border:1px solid var(--gold-mid);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.player-shell .player{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;margin:0;border:0;object-fit:cover;background:#000}
+.player-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:#000;color:var(--ivory);font:inherit;text-align:left}
+.player-play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:none}
+.player-play::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.05) 40%,rgba(5,5,5,.78))}
+.play-disc{position:absolute;z-index:2;left:50%;top:44%;transform:translate(-50%,-50%);
+  width:84px;height:84px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(5,5,5,.62);border:2px solid var(--gold-bright);color:var(--gold-bright);
+  font-size:30px;padding-left:6px;transition:.25s}
+.player-play:hover .play-disc,.player-play:focus-visible .play-disc{background:var(--gold-bright);color:#0A0908}
+.player-caption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:22px 26px;display:block}
+.player-caption small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:7px}
+.player-caption strong{display:block;font-family:var(--display);font-weight:500;font-size:clamp(24px,3.4vw,38px);line-height:1.12;color:var(--ivory)}
+.player-shell.playing .player-play{display:none}
+.now-playing{margin-top:16px;font-size:16.5px;font-weight:600;color:var(--gold-bright)}
+.track-label{margin-top:56px;font-size:12.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-bright)}
+/* clean lesson list: thumbnail row, title, category, duration */
+.lessons{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-top:24px}
+button.lesson{display:flex;gap:18px;align-items:center;width:100%;padding:12px;
+  background:#100E0B;border:1px solid var(--line-d);text-align:left;cursor:pointer;color:inherit;font:inherit;transition:.2s}
+button.lesson:hover,button.lesson:focus-visible{border-color:var(--gold-mid)}
+button.lesson.active{border-color:var(--gold-bright);background:#1B1508;box-shadow:inset 3px 0 0 var(--gold-bright)}
+.lesson-thumb{position:relative;flex:none;width:150px;aspect-ratio:16/9;overflow:hidden;background:#000}
+.lesson-thumb img{width:100%;height:100%;object-fit:cover;filter:none}
+.lesson-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(5,5,5,.65);border:1.5px solid var(--gold-bright);color:var(--gold-bright);font-size:14px;padding-left:3px}
+.lesson-meta small{display:block;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--forge-bright);margin-bottom:6px}
+.lesson-meta strong{display:block;font-size:17.5px;font-weight:700;line-height:1.35;color:var(--ivory)}
+/* 6 — curriculum tracks */
+.tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+.track{border:1px solid var(--line-d);border-top:2px solid #4A4438;padding:28px;background:#0D0B09}
+.track-live{border-top-color:var(--gold-bright);background:#171207}
+.track-k{font-size:11px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--mut-dark);margin-bottom:14px}
+.track-live .track-k{color:var(--gold-bright)}
+.track h3{color:var(--ivory);font-size:25px;margin-bottom:10px}
+.track p:last-child{color:var(--body-dark);font-size:16.5px}
+@media(max-width:980px){.tracks{grid-template-columns:1fr 1fr}.lessons{grid-template-columns:1fr}}
+@media(max-width:760px){
+  .logo-plaque{width:min(280px,100%);height:108px}.logo-plaque img{max-height:78px}
+  .plaque-arm{height:118px}.plaque-arm img{max-height:88px}
+  .tracks{grid-template-columns:1fr}
+  .lesson-thumb{width:118px}.lesson-meta strong{font-size:16px}
+  .play-disc{width:68px;height:68px;font-size:24px}
+  .player-caption{padding:16px 18px}
+}
+/* emblem plaques: square-ish, artwork large and clear */
+.plaque-emblem{width:216px;height:156px;padding:14px 18px}
+.plaque-emblem img{max-height:128px}
+.plaque-arm.plaque-emblem{width:232px;height:168px}
+.plaque-arm.plaque-emblem img{max-height:140px}
+.menu-btn{white-space:nowrap}
+@media(max-width:760px){
+  .menu-btn{padding:12px 14px;letter-spacing:.16em;font-size:12px}
+  .brand b{letter-spacing:.22em;font-size:19px}
+  .plaque-emblem{width:204px;height:148px}.plaque-emblem img{max-height:120px}
+  .plaque-arm.plaque-emblem{width:216px;height:156px}.plaque-arm.plaque-emblem img{max-height:128px}
+}
+.player-caption small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0}
+.player-play::after{background:linear-gradient(180deg,rgba(5,5,5,0) 55%,rgba(5,5,5,.72))}
+.player-caption strong[hidden]{display:none!important}
+
+.tips{display:grid;grid-template-columns:1fr;gap:14px}@media(min-width:800px){.tips{grid-template-columns:1fr 1fr}}.tip{border:1px solid rgba(212,175,55,.35);padding:22px}.tip h3{margin:.2em 0}.tip .n{color:var(--gold,#D4AF37);letter-spacing:.2em}
+.tip-card{border:1px solid rgba(212,175,55,.35);padding:22px}.tip-card .n{color:#D4AF37;letter-spacing:.2em}
+
+/* ============================================================
+   SHELFSIGHT LOGO + VIDEO FIX (two-team merge, 31 Dec)
+   A: width-driven logo, HTML-title player. B: preview films.
+   ============================================================ */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.logo-plaque{border-radius:3px;box-shadow:inset 0 0 0 4px #FBF8F1,inset 0 0 0 5px #E3D5AE,0 18px 44px rgba(0,0,0,.45)}
+.plaque-shelf{width:min(360px,100%);height:auto;padding:20px 22px;margin:18px 0 20px}
+.plaque-shelf img{width:100%;height:auto;max-width:none;max-height:none;object-fit:contain}
+.plaque-shelf-arm{width:min(440px,100%);height:auto;padding:24px 28px;margin:0 0 34px}
+.plaque-shelf-arm img{width:100%;height:auto;max-width:none;max-height:none;object-fit:contain}
+@media(max-width:760px){
+  .plaque-shelf{width:100%;max-width:380px;padding:16px 18px;margin:16px 0 18px}
+  .plaque-shelf-arm{width:100%;max-width:400px;padding:18px 20px;margin:0 0 28px}
+}
+/* player: stage + caption bar below, title always visible */
+.player-shell{width:100%;aspect-ratio:auto;background:#100E0B;border:1px solid var(--gold-mid);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.player-stage{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.player-stage .player{position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;object-fit:cover;background:#000}
+.player-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;cursor:pointer;background:#000;color:var(--ivory);font:inherit;text-align:left}
+.player-play>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.player-play::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,5,.18),rgba(5,5,5,0) 34%,rgba(5,5,5,0) 62%,rgba(5,5,5,.55))}
+.play-disc{position:absolute;z-index:2;left:auto;top:auto;right:18px;bottom:18px;transform:none;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--gold-bright);border:2px solid #FFE9A8;color:#0A0908;font-size:30px;padding-left:6px;box-shadow:0 10px 30px rgba(0,0,0,.55);transition:.25s}
+.player-play:hover .play-disc,.player-play:focus-visible .play-disc{background:#FFE9A8;transform:scale(1.05)}
+.player-badge,.player-dur{position:absolute;z-index:2;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:rgba(5,5,5,.78);color:var(--gold-bright);border:1px solid rgba(212,175,55,.65);padding:7px 11px}
+.player-badge{left:14px;top:14px}
+.player-dur{left:14px;bottom:14px}
+.player-caption{position:static;display:block;background:#100E0B;border-top:2px solid var(--gold-mid);padding:18px 20px 20px}
+.player-caption small{display:block;font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-bright);margin-bottom:8px;white-space:normal}
+.player-caption strong{display:block;font-family:var(--display);font-weight:560;font-size:clamp(26px,6.5vw,38px);line-height:1.14;color:var(--ivory)}
+.player-meta{display:block;margin-top:9px;font-size:15.5px;font-weight:650;color:var(--body-dark)}
+.player-shell.playing .player-play{display:none}
+@media(min-width:761px){.play-disc{width:88px;height:88px;font-size:34px;right:24px;bottom:24px}.player-caption{padding:22px 26px 24px}}
+/* lesson + preview lists: big rows, readable HTML text */
+.lessons{display:grid;grid-template-columns:1fr;gap:12px;margin-top:24px}
+.lessons-fmcg{counter-reset:lesson}
+button.lesson{display:flex;gap:16px;align-items:center;width:100%;min-height:104px;padding:14px;background:#100E0B;border:1px solid var(--line-d);text-align:left;cursor:pointer;color:inherit;font:inherit}
+.lessons-fmcg button.lesson{counter-increment:lesson}
+button.lesson:hover,button.lesson:focus-visible{border-color:var(--gold-mid)}
+button.lesson.active{border-color:var(--gold-bright);background:#1B1508;box-shadow:inset 4px 0 0 var(--gold-bright)}
+.lesson-thumb{position:relative;flex:none;width:132px;aspect-ratio:16/9;overflow:hidden;background:#000}
+.lesson-thumb img{width:100%;height:100%;object-fit:cover}
+.lessons-fmcg .lesson-thumb::after{content:counter(lesson,decimal-leading-zero);position:absolute;left:0;bottom:0;z-index:2;background:rgba(5,5,5,.82);color:var(--gold-bright);font-size:15px;font-weight:800;letter-spacing:.08em;padding:4px 8px}
+.lesson-chip{position:absolute;left:0;bottom:0;z-index:2;background:var(--gold-bright);color:#0A0908;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:4px 8px}
+.lesson-play{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(5,5,5,.68);border:1.5px solid var(--gold-bright);color:var(--gold-bright);font-size:14px;padding-left:3px}
+.lesson-meta small{display:block;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--forge-bright);margin-bottom:6px}
+.lesson-meta strong{display:block;font-size:17px;font-weight:700;line-height:1.32;color:var(--ivory)}
+.lesson-sub{display:block;margin-top:5px;font-size:14px;color:var(--body-dark)}
+.preview-sub{margin-top:12px;font-size:16.5px;color:var(--body-dark)}
+.track-preview{border-top-color:var(--gold-mid)}
+.track-preview .track-k{color:var(--gold-bright)}
+.coming-list{display:grid;grid-template-columns:1fr;gap:12px;margin-top:24px}
+.coming-row{border:1px solid var(--line-d);padding:18px 20px;background:#0D0B09}
+.coming-row p:last-child{color:var(--body-dark);font-size:16px;line-height:1.55}
+@media(min-width:981px){
+  .lessons{grid-template-columns:1fr 1fr;gap:14px 28px}
+  button.lesson{min-height:122px}.lesson-thumb{width:168px}.lesson-meta strong{font-size:18.5px}
+  .coming-list{grid-template-columns:1fr 1fr}
+}
+/* YouTube-style thumbnails: manager merge B all-25 + A player rules */
+.player-badge,.player-dur{display:none!important}
+@media(max-width:760px){
+ .lessons{grid-template-columns:1fr;gap:22px}
+ button.lesson{flex-direction:column;align-items:stretch;padding:0 0 16px;overflow:hidden}
+ .lesson-thumb{width:100%}
+ .lesson-meta{padding:0 16px}
+ .lesson-meta strong{font-size:19px}
+ .lessons-fmcg .lesson-thumb::after,.lesson-chip{display:none}
+}
