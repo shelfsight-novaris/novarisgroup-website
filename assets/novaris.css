@@ -557,3 +557,35 @@ button.lesson.active{border-color:var(--gold-bright);background:#1B1508;box-shad
   .lockup-group{font-size:11.5px;letter-spacing:.24em;gap:11px}
   .lockup-kitora .logo-plaque{width:100%;max-width:400px;padding:16px 18px}
 }
+
+/* ============================================================
+   TEAM A — MINI LOGO CHIPS: ledger + footer (31 Dec 2026)
+   Small ivory plaque per company so navy/dark logos stay clear
+   on black. Uniform size per row = aligned, premium, uncrowded.
+   Name text stays beside/below, so img alt is decorative ("").
+   ============================================================ */
+.mini-logo{display:flex;align-items:center;justify-content:center;flex:none;
+  background:linear-gradient(180deg,#FDFBF6,#F1E9D6);
+  border:1px solid rgba(212,175,55,.75);border-radius:3px;
+  box-shadow:inset 0 0 0 3px #FBF8F1,inset 0 0 0 4px #E3D5AE,0 8px 22px rgba(0,0,0,.38);
+  padding:6px 8px;transition:border-color .25s,transform .25s}
+.mini-logo img{width:100%;height:100%;object-fit:contain;filter:none}
+/* homepage ledger: chip above the name, same size in all 5 columns */
+.ledger .mini-logo{width:104px;height:60px;margin:0 0 16px;
+  font-size:inherit;letter-spacing:normal;text-transform:none;line-height:normal;color:inherit}
+.ledger a:hover .mini-logo,.ledger a:focus-visible .mini-logo{
+  border-color:var(--gold-bright);transform:translateY(-2px)}
+/* footer Companies list: chip left, name + tagline right */
+.foot .foot-co{display:flex;align-items:center;gap:14px;margin:14px 0}
+.foot .mini-logo{width:72px;height:48px;padding:5px 7px}
+.foot-co-text{display:block;min-width:0;line-height:1.35}
+.foot .foot-co:hover .mini-logo,.foot .foot-co:focus-visible .mini-logo{
+  border-color:var(--gold-bright);transform:translateY(-1px)}
+@media(max-width:980px){
+  .ledger .mini-logo{width:96px;height:56px;margin-bottom:14px}
+}
+@media(max-width:760px){
+  .ledger .mini-logo{width:88px;height:52px;margin-bottom:13px;padding:5px 7px}
+  .foot .foot-co{gap:12px;margin:12px 0}
+  .foot .mini-logo{width:64px;height:44px}
+}
