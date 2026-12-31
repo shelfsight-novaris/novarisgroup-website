@@ -509,3 +509,51 @@ button.lesson.active{border-color:var(--gold-bright);background:#1B1508;box-shad
  .lesson-meta strong{font-size:19px}
  .lessons-fmcg .lesson-thumb::after,.lesson-chip{display:none}
 }
+
+/* ============================================================
+   TEAM A — BRAND LOCKUP SIGNATURES (31 Dec 2026)
+   Every company logo, every page/card, carries directly under
+   it: (1) its own two-beat tagline in Fraunces with gold-foil
+   italic second beat — same writing system as Novaris
+   "A New Star Rises. The World Follows." — and (2) a clear
+   letterspaced gold seal: A NOVARIS GROUP COMPANY.
+   Logos/colours untouched; emblem-only brands also get their
+   wordmark in the lockup on their own page.
+   ============================================================ */
+.brand-lockup{display:block;max-width:460px;margin:20px 0 24px}
+.brand-lockup .logo-plaque{margin:0}
+.arm-hero .brand-lockup{max-width:500px;margin:0 0 36px}
+.lockup-sign{display:block;padding-top:20px}
+.lockup-name{display:block;font-family:var(--display);font-weight:500;
+  font-size:clamp(36px,4.4vw,50px);line-height:1.05;letter-spacing:.005em;color:var(--ivory);margin-bottom:8px}
+.lockup-tag{display:block;font-family:var(--display);font-weight:500;
+  font-size:clamp(24px,2.7vw,31px);line-height:1.2;letter-spacing:-.005em;color:var(--ivory);max-width:24ch}
+.arm-hero .lockup-tag{font-size:clamp(28px,3.4vw,38px)}
+.lockup-tag em{display:block;font-family:var(--accent);font-style:italic;font-weight:560;
+  background:var(--gold-foil);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lockup-group{display:flex;align-items:center;gap:14px;margin-top:18px;
+  font-size:12.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold-bright);white-space:nowrap}
+.lockup-group i{flex:none;width:7px;height:7px;background:var(--gold-bright);transform:rotate(45deg)}
+.lockup-group::after{content:"";flex:1;height:1px;min-width:28px;
+  background:linear-gradient(90deg,var(--gold-mid),transparent)}
+/* Kitora artwork is wide with small baked text: give it a wide
+   plaque so the logo itself reads, seal below does the rest */
+.lockup-kitora .logo-plaque{width:min(420px,100%);height:auto;padding:20px 24px}
+.lockup-kitora .logo-plaque img{width:100%;height:auto;max-width:none;max-height:none}
+/* ledger + footer text lockups carry the tagline too */
+.ledger-tag{display:block;margin-top:9px;font-family:var(--accent);font-style:italic;
+  font-size:16.5px;line-height:1.35;color:var(--body-dark)}
+.foot-tag{display:block;margin-top:3px;font-family:var(--accent);font-style:italic;
+  font-size:15px;line-height:1.4;color:#A79F91}
+.foot a:hover .foot-tag{color:var(--gold-bright)}
+/* Novaris header: never hide "Group of Companies" on mobile */
+@media(max-width:760px){
+  .brand small{display:block;font-size:9px;letter-spacing:.24em;margin-top:3px}
+  .brand-lockup{max-width:100%;margin:16px 0 20px}
+  .arm-hero .brand-lockup{margin:0 0 30px}
+  .lockup-tag{font-size:24px}
+  .arm-hero .lockup-tag{font-size:28px}
+  .lockup-group{font-size:11.5px;letter-spacing:.24em;gap:11px}
+  .lockup-kitora .logo-plaque{width:100%;max-width:400px;padding:16px 18px}
+}
