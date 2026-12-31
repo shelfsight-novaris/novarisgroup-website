@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240"><rect width="240" height="240" fill="#2A0510"/><path d="M35 155 L55 70 L95 120 L120 45 L145 120 L185 70 L205 155 Z" fill="#A31621" stroke="#FFD97A" stroke-width="6" stroke-linejoin="round"/><rect x="35" y="165" width="170" height="18" fill="#FFD97A"/><circle cx="120" cy="128" r="14" fill="#FFD97A"/><circle cx="55" cy="62" r="10" fill="#FF7A45"/><circle cx="185" cy="62" r="10" fill="#FF7A45"/><circle cx="120" cy="38" r="11" fill="#FFD97A"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 0 228 186" role="img" aria-label="ForgeCrown — refined royal crown in burgundy, black and gold">
+<title>ForgeCrown royal crown emblem</title>
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#8A6D14"/><stop offset=".38" stop-color="#C9A227"/><stop offset=".55" stop-color="#FFE9A8"/><stop offset=".78" stop-color="#D4AF37"/><stop offset="1" stop-color="#9A7B24"/>
+</linearGradient>
+<linearGradient id="velvet" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#6E1423"/><stop offset=".55" stop-color="#4A0E18"/><stop offset="1" stop-color="#2B0710"/>
+</linearGradient>
+<linearGradient id="onyx" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#211D18"/><stop offset="1" stop-color="#0A0908"/>
+</linearGradient>
+</defs>
+<!-- finial orbs -->
+<circle cx="38" cy="34" r="9" fill="url(#gold)"/><circle cx="222" cy="34" r="9" fill="url(#gold)"/>
+<circle cx="88" cy="52" r="7" fill="url(#gold)"/><circle cx="172" cy="52" r="7" fill="url(#gold)"/>
+<!-- central Novaris star above the crown -->
+<path d="M130 2 L136.5 19 L154 25 L136.5 31 L130 48 L123.5 31 L106 25 L123.5 19 Z" fill="url(#gold)"/>
+<!-- crown body: burgundy velvet, black inner panels, gold linework -->
+<path d="M34 132 L42 46 L84 92 L130 34 L176 92 L218 46 L226 132 Z" fill="url(#velvet)" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M62 124 L66 78 L92 108 L130 62 L168 108 L194 78 L198 124 Z" fill="url(#onyx)" opacity=".82"/>
+<path d="M84 92 L104 124 M176 92 L156 124 M130 34 L130 118" fill="none" stroke="url(#gold)" stroke-width="2.4" opacity=".85"/>
+<!-- central gem -->
+<path d="M130 84 L144 102 L130 124 L116 102 Z" fill="#8E1B2E" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="130" cy="101" r="4" fill="#FFE9A8"/>
+<!-- band -->
+<rect x="30" y="134" width="200" height="26" rx="3" fill="url(#onyx)" stroke="url(#gold)" stroke-width="4"/>
+<rect x="30" y="141" width="200" height="2" fill="url(#gold)" opacity=".8"/>
+<circle cx="66" cy="150" r="5" fill="#8E1B2E" stroke="#D4AF37" stroke-width="2"/>
+<circle cx="130" cy="150" r="6" fill="url(#gold)"/>
+<circle cx="194" cy="150" r="5" fill="#8E1B2E" stroke="#D4AF37" stroke-width="2"/>
+<!-- base rule -->
+<path d="M52 176 H208" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+<path d="M104 176 h52" stroke="#6E1423" stroke-width="3" stroke-linecap="round"/>
+</svg>
